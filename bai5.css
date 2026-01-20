@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: rgb(161, 162, 163);
+    font-weight: 700;
+}
+
+.header {
+    font-weight: 700;
+    font-family: sans-serif;
+    text-align: center;
+}
+.list-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding:20px 400px;
+    width: 100%;
+    text-align: center;
+}
+.food-card {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.price {
+}
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.food-card1 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.food-card .card-item img{
+    border-radius: 12px;
+    flex: 2;
+}
+.food-card2 {
+
+}
+img{
+    object-fit: cover;
+    width: 420px;
+    height: 200px;
+}
+.food-card1 .card-item img{
+    flex: 1;
+    width: 200px;
+    border-radius: 12px;
+
+}
+.card-item img{
+    flex: 2;
+}
+.card-item{
+    background-color: #fff;
+    border: 1px solid transparent;
+    border-radius: 12px;
+}
+.price{
+    color: #e1bb85;
+}
